@@ -1,0 +1,28 @@
+[package]
+name = "mumble-bar"
+version = "0.1.0"
+authors = ["Robert Plant <rob@robertplant.io>"]
+edition = "2024"
+rust-version = "1.85"
+description = "Mumble plugin that writes your channel, who's in it and who's talking to a file for your status bar"
+license = "MIT"
+repository = "https://github.com/RobertPlant/mumble-bar"
+readme = "README.md"
+keywords = ["mumble", "plugin", "i3status-rs", "waybar", "polybar"]
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+serde_json = "1"
+thiserror = "2"
+
+[lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+indexing_slicing = "deny"
+wildcard_enum_match_arm = "deny"
+match_wildcard_for_single_variants = "deny"
+as_conversions = "deny"
+must_use_candidate = "warn"
